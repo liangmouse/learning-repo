@@ -1,0 +1,6 @@
+/.alma-snapshots/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
